@@ -1,0 +1,11 @@
+[project]
+name = "program-space"
+version = "0.1.0"
+description = "Open replication of Heuristic Learning: LLM-proposed programs, verifier-selected, under a complexity budget"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Yihan Zhou" }]
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
